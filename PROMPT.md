@@ -1,0 +1,1 @@
+Prompt: square illustration, no text; plump orange cat, eyes closed in exaggerated innocence, dark teal background; trail of white flour pawprints from a tipped flour bag to the cat, flour on one front paw and nose; single gag readable at thumbnail size.
